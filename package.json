@@ -1,0 +1,30 @@
+{
+  "name": "fitness-schedule-booking",
+  "version": "1.0.0",
+  "description": "Fitness app schedule booking system REST API",
+  "main": "server.js",
+  "scripts": {
+    "prestart": "npm install",
+    "pretest": "npm install",
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "cross-env PORT=8001 mocha \"test/**/*.test.js\" \"tests/**/*.test.js\" --exit --reporter mocha-multi-reporters --reporter-options configFile=config.json"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "mocha": "^10.2.0",
+    "chai": "^4.3.7",
+    "mocha-multi-reporters": "^1.5.1",
+    "mocha-junit-reporter": "^2.2.1",
+    "cross-env": "^7.0.3",
+    "supertest": "^6.3.3"
+  },
+  "keywords": ["fitness", "booking", "schedule", "api"],
+  "author": "Fitness App Team",
+  "license": "MIT"
+}
